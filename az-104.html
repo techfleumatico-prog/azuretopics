@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AZ-104 Azure Administrator Questions</title>
+  <style>
+    body { max-width: 52rem; margin: 3rem auto; padding: 0 1rem; color: #172b4d; font: 1rem/1.6 system-ui, sans-serif; }
+    h1, h2 { color: #0078d4; }
+    a { color: #005a9e; }
+    section { margin: 2rem 0; }
+    details { margin: .75rem 0; padding: .75rem 1rem; border: 1px solid #c8d6e5; border-radius: .5rem; }
+    summary { cursor: pointer; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <main>
+    <p><a href="index.html">← All certifications</a></p>
+    <h1>AZ-104: Azure Administrator</h1>
+    <p>Review these administrator questions by topic. Open each question to check the answer.</p>
+
+    <section aria-labelledby="identity-governance">
+      <h2 id="identity-governance">1. Identity and Governance</h2>
+      <details><summary>What is the difference between an Azure role assignment and an Entra ID role?</summary><p>An Azure role assignment grants access to Azure resources. An Entra ID role grants permissions to manage identity directory objects and services.</p></details>
+      <details><summary>How does Azure role-based access control (RBAC) scope work?</summary><p>Access can be assigned at management group, subscription, resource group, or individual resource scope; permissions generally flow down to child scopes.</p></details>
+      <details><summary>What is an Azure resource lock used for?</summary><p>A lock helps protect a resource from accidental deletion or modification, even when a user has permission to manage it.</p></details>
+    </section>
+
+    <section aria-labelledby="storage">
+      <h2 id="storage">2. Storage</h2>
+      <details><summary>Which Azure Storage service is designed for unstructured object data?</summary><p>Blob Storage stores unstructured data such as documents, images, and backups.</p></details>
+      <details><summary>What is the difference between a storage account access key and a shared access signature (SAS)?</summary><p>An account key provides broad access to the storage account. A SAS grants delegated access with specified permissions and an optional expiration.</p></details>
+      <details><summary>What does the Azure Files service provide?</summary><p>Azure Files provides managed file shares that can be accessed using standard file-sharing protocols.</p></details>
+    </section>
+
+    <section aria-labelledby="compute">
+      <h2 id="compute">3. Compute Resources</h2>
+      <details><summary>When should you use a virtual machine scale set?</summary><p>Use a scale set to deploy and manage a group of load-balanced virtual machines that can scale out or in based on demand.</p></details>
+      <details><summary>What is an availability set designed to improve?</summary><p>It distributes virtual machines across fault and update domains to reduce the impact of hardware failures and planned maintenance.</p></details>
+      <details><summary>What is an Azure App Service plan?</summary><p>It defines the compute resources, region, and pricing tier used to host App Service apps.</p></details>
+    </section>
+
+    <section aria-labelledby="networking-operations">
+      <h2 id="networking-operations">4. Networking, Monitoring, and Resilience</h2>
+      <details><summary>What is a network security group (NSG)?</summary><p>An NSG contains inbound and outbound security rules that allow or deny network traffic to Azure resources.</p></details>
+      <details><summary>What is the purpose of Azure Monitor?</summary><p>Azure Monitor collects and analyzes metrics and logs to help observe the health and performance of applications and infrastructure.</p></details>
+      <details><summary>How does Azure Backup help protect workloads?</summary><p>Azure Backup creates and manages recovery points that can be used to restore supported data and workloads.</p></details>
+    </section>
+  </main>
+</body>
+</html>
