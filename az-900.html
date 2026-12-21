@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AZ-900 Azure Fundamentals Questions</title>
+  <style>
+    body { max-width: 52rem; margin: 3rem auto; padding: 0 1rem; color: #172b4d; font: 1rem/1.6 system-ui, sans-serif; }
+    h1, h2 { color: #0078d4; }
+    a { color: #005a9e; }
+    section { margin: 2rem 0; }
+    details { margin: .75rem 0; padding: .75rem 1rem; border: 1px solid #c8d6e5; border-radius: .5rem; }
+    summary { cursor: pointer; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <main>
+    <p><a href="index.html">← All certifications</a></p>
+    <h1>AZ-900: Azure Fundamentals</h1>
+    <p>Review these questions by topic. Open each question to check the answer.</p>
+
+    <section aria-labelledby="cloud-concepts">
+      <h2 id="cloud-concepts">1. Cloud Concepts</h2>
+      <details><summary>What is the difference between CapEx and OpEx in cloud computing?</summary><p>CapEx is an upfront investment in physical infrastructure. OpEx is ongoing spending on services as they are used, which is typical of cloud consumption.</p></details>
+      <details><summary>What is the shared responsibility model?</summary><p>It describes how security responsibilities are divided between the cloud provider and customer. The provider secures the cloud infrastructure, while customers remain responsible for items such as their data and access configuration.</p></details>
+      <details><summary>How do IaaS, PaaS, and SaaS differ?</summary><p>IaaS provides virtualized infrastructure, PaaS provides a managed platform for building and running applications, and SaaS provides a complete application for users.</p></details>
+    </section>
+
+    <section aria-labelledby="architecture-services">
+      <h2 id="architecture-services">2. Azure Architecture and Services</h2>
+      <details><summary>What is an Azure region?</summary><p>A region is a geographic area containing one or more datacenters connected through a low-latency network.</p></details>
+      <details><summary>What is the purpose of an availability zone?</summary><p>An availability zone is a physically separate location within an Azure region, designed to improve resilience against datacenter-level failures.</p></details>
+      <details><summary>When would you use an Azure virtual machine?</summary><p>Use a virtual machine when you need control over the operating system and environment to run a workload, such as a custom application or legacy software.</p></details>
+    </section>
+
+    <section aria-labelledby="security-identity">
+      <h2 id="security-identity">3. Security, Identity, and Access</h2>
+      <details><summary>What does Microsoft Entra ID provide?</summary><p>Microsoft Entra ID provides cloud identity and access management, including authentication and single sign-on.</p></details>
+      <details><summary>What is multifactor authentication (MFA)?</summary><p>MFA requires users to verify their identity with more than one type of evidence, adding protection beyond a password.</p></details>
+      <details><summary>What is the principle of least privilege?</summary><p>Give each identity only the permissions it needs to perform its tasks, and no more.</p></details>
+    </section>
+
+    <section aria-labelledby="governance-management">
+      <h2 id="governance-management">4. Governance and Management</h2>
+      <details><summary>What is the purpose of Azure Resource Manager (ARM)?</summary><p>ARM is the deployment and management service for Azure. It lets you create, update, and organize resources through a consistent control plane.</p></details>
+      <details><summary>How do Azure Policy and resource locks help govern resources?</summary><p>Azure Policy evaluates and enforces organizational rules; resource locks help prevent accidental deletion or modification.</p></details>
+      <details><summary>What can Azure Cost Management help you do?</summary><p>It helps monitor, analyze, and optimize Azure spending, including setting budgets and reviewing cost trends.</p></details>
+    </section>
+  </main>
+</body>
+</html>
